@@ -1,0 +1,1 @@
+> Red Hat Hybrid Cloud Adoption Practice
